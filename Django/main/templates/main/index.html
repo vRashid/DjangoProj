@@ -1,0 +1,138 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodman Recipes</title>
+  <link rel="stylesheet" href="{% static 'main/style.css' %}">
+</head>
+<body>
+
+<header>
+  <h1>FOODIELAND</h1>
+  <div class="categories">
+  <div class="category">
+    <span class="icon">🍙</span>
+    <span class="label">Breakfast</span>
+  </div>
+  <div class="category">
+    <span class="icon">🥬</span>
+    <span class="label">Vegan</span>
+  </div>
+  <div class="category">
+    <span class="icon">🥩</span>
+    <span class="label">Meat</span>
+  </div>
+  <div class="category">
+    <span class="icon">🍰</span>
+    <span class="label">Dessert</span>
+  </div>
+  <div class="category">
+    <span class="icon">🥪</span>
+    <span class="label">Lunch</span>
+  </div>
+  <div class="category">
+    <span class="icon">🍫</span>
+    <span class="label">Chocolate</span>
+  </div>
+</div>
+  <button class="view-all">View All Categories</button>
+</header>
+
+
+  <h2>Simple and tasty recipes</h2>
+  <p class="intro">
+    Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. amet nulla a metus.
+  </p>
+
+  <section class="recipes">
+    <!-- Recipe Cards -->
+    <div class="card">
+      <img src="{% static 'main/sekiller/image26_1_.png' %}" alt="Wagyu Burger">
+      <div class="card-content">
+        <h3>Big and Juicy Wagyu Beef Cheeseburger</h3>
+        <p>30 Minutes | Meat</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/balig.png' %}" alt="Salmon">
+      <div class="card-content">
+        <h3>Fresh Lime Roasted Salmon with Ginger Sauce</h3>
+        <p>15 Minutes | Fish</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/pankek.png' %}" alt="Pancake">
+      <div class="card-content">
+        <h3>Strawberry Oatmeal Pancake with Honey Syrup</h3>
+        <p>30 Minutes | Breakfast</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/mixed.png' %}" alt="Salad">
+      <div class="card-content">
+        <h3>Fresh and Healthy Mixed Mayonnaise Salad</h3>
+        <p>30 Minutes | Healthy</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/meatballs.png' %}" alt="Meatballs">
+      <div class="card-content">
+        <h3>Chicken Meatballs with Cream Cheese</h3>
+        <p>30 Minutes | Meat</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/reklams.png' %}"ə alt="Healthy Food">
+      <div class="card-content">
+        <h3>Don't forget to eat healthy food</h3>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/meyvelipankek.png' %}" alt="Fruity Pancake">
+      <div class="card-content">
+        <h3>Fruity Pancake with Orange & Blueberry</h3>
+        <p>30 Minutes | Dessert</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/qaynamiscuce.png' %}" alt="Chicken Rice">
+      <div class="card-content">
+        <h3>The Best Easy One Pot Chicken and Rice</h3>
+        <p>30 Minutes | Meat</p>
+      </div>
+    </div>
+    <div class="card">
+      <img src="{% static 'main/sekiller/makaron2.png' %}" alt="Chicken Pasta">
+      <div class="card-content">
+        <h3>The Creamiest Creamy Chicken and Bacon Pasta</h3>
+        <p>30 Minutes | Noodles</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="subscribe">
+    <h2>Deliciousness to your inbox</h2>
+    <input type="email" placeholder="Enter your email" />
+    <button>Subscribe</button>
+  </section>
+
+  <footer>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <div class="footer-links">
+      <a href="#">Recipes</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact</a>
+      <a href="#">About me</a>
+    </div>
+    <p>© 2023 Foodman. Powered by Elain</p>
+    <div>
+      <span>🔵 Facebook</span> |
+      <span>🐦 Twitter</span> |
+      <span>📸 Instagram</span>
+    </div>
+  </footer>
+
+</body>
+</html>
